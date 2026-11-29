@@ -1514,25 +1514,25 @@ const GALLERY_ITEMS = [
     cat: "senior",
     title: "Zwycięskie Derby Gminy: Naprzód Świbie 2:0 Naprzód Łubie",
     subtitle: "Eurotech Klasa B • Kolejka 11 • Stadion „Kęp Noł”",
-    img: "assets/hero-senior.png?v=2"
+    img: "assets/hero-senior.png?v=3"
   },
   {
     cat: "academy",
     title: "Turniej Naprzód Świbie Kids Cup – Emocje najmłodszych!",
     subtitle: "Skrzaty, Żaki, Orliki i Młodziki przy ul. Sportowej 51",
-    img: "assets/hero-academy.png?v=2"
+    img: "assets/hero-academy.png?v=3"
   },
   {
     cat: "stadium",
     title: "Twierdza „Kęp Noł” w Świbiu (Płyta 100m × 60m)",
     subtitle: "Domowe boisko Biało-Czarnych od 1952 roku",
-    img: "assets/hero-senior.png?v=2"
+    img: "assets/hero-senior.png?v=3"
   },
   {
     cat: "academy",
     title: "Trening techniki i koordynacji w Szkółce Piłkarskiej",
     subtitle: "Nabór otwarty dla chłopców i dziewczynek (4–14 lat)",
-    img: "assets/hero-academy.png?v=2"
+    img: "assets/hero-academy.png?v=3"
   }
 ];
 
